@@ -1,0 +1,10 @@
+{
+  "name": "Orqenza-Ai",
+  "description": "AI Doctor for Social Media Growth. Enter your username, discover what's stopping your growth, and get simple, actionable step-by-step solutions.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
